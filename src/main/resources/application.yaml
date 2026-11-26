@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: shop
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/dev
+    password: 1234
+    username: postgres
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+server:
+  port: 9000
+  tomcat:
+    threads:
+      max: 100
+      min-spare: 10
+    connection-timeout: 3s
+    keep-alive-timeout: 15
